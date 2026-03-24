@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CTRL ALT FOCUS</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <p class="tag">FOCUS SYSTEM</p>
+        <h1>CTRL+ALT+FOCUS</h1>
+      </div>
+      <div class="status-pill" id="status">Waiting to start</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel setup-panel">
+        <div class="panel-title-row">
+          <h2>Session Setup</h2>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="focusTime">Focus Time</label>
+            <input type="number" id="focusTime" min="1" placeholder="Minutes" />
+          </div>
+
+          <div class="field">
+            <label for="breakTime">Break Time</label>
+            <input type="number" id="breakTime" min="1" placeholder="Minutes" />
+          </div>
+
+          <div class="field">
+            <label for="laps">Laps</label>
+            <input type="number" id="laps" min="1" placeholder="Count" />
+          </div>
+
+          <div class="field">
+            <label for="language">Language</label>
+            <select id="language">
+              <option value="en">English</option>
+              <option value="ml">Malayalam</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field full-field">
+          <label for="allowedUrls">Allowed Websites</label>
+          <textarea id="allowedUrls" placeholder="wikipedia.org
+scholar.google.com
+openai.com"></textarea>
+        </div>
+
+        <div class="button-grid">
+          <button id="saveBtn" class="btn blue">Save</button>
+          <button id="startBtn" class="btn green">Start Focus</button>
+          <button id="stopBtn" class="btn red">Stop</button>
+          <button id="resetBtn" class="btn gray">Reset</button>
+        </div>
+      </section>
+
+      <section class="panel right-panel">
+        <div class="stats-grid">
+          <div class="stat-card score">
+            <span>Score</span>
+            <strong id="score">100</strong>
+          </div>
+
+          <div class="stat-card timer">
+            <span>Timer</span>
+            <strong id="timer">00:00</strong>
+          </div>
+
+          <div class="stat-card lap">
+            <span>Lap</span>
+            <strong id="lap">1</strong>
+          </div>
+
+          <div class="stat-card distraction">
+            <span>Distractions</span>
+            <strong id="distractions">0</strong>
+          </div>
+        </div>
+
+        <div class="mode-box">
+          <span class="mode-label">Current Mode</span>
+          <div id="mode">Waiting to start</div>
+        </div>
+
+        <div class="summary-box">
+          <h2>Session Summary</h2>
+          <div class="summary-item" id="finalScore">Final Score: 100</div>
+          <div class="summary-item" id="finalDistractions">Total Distractions: 0</div>
+          <div class="summary-sites" id="finalSites">Distracted Websites: None</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

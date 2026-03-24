@@ -1,0 +1,295 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(135deg, #0b1220, #111827, #172554);
+  color: #f8fafc;
+  padding: 14px;
+  overflow: hidden;
+}
+
+.app {
+  max-width: 1280px;
+  height: calc(100vh - 28px);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(96, 165, 250, 0.18);
+  border-radius: 20px;
+  padding: 18px 22px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #93c5fd;
+  margin-bottom: 6px;
+}
+
+.topbar h1 {
+  font-size: 2rem;
+  color: #60a5fa;
+  letter-spacing: 1px;
+}
+
+.status-pill {
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  min-width: 180px;
+}
+
+.layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 14px;
+  min-height: 0;
+}
+
+.panel {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(96, 165, 250, 0.18);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  min-height: 0;
+}
+
+.setup-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.panel-title-row h2,
+.summary-box h2 {
+  color: #facc15;
+  font-size: 1.2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-field {
+  flex: 1;
+  min-height: 0;
+}
+
+label {
+  margin-bottom: 6px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #334155;
+  color: white;
+  font-size: 15px;
+}
+
+textarea {
+  flex: 1;
+  min-height: 130px;
+  resize: none;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.blue {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+}
+
+.green {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+}
+
+.red {
+  background: linear-gradient(90deg, #dc2626, #ef4444);
+}
+
+.gray {
+  background: linear-gradient(90deg, #475569, #64748b);
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat-card {
+  border-radius: 16px;
+  padding: 18px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-card span {
+  font-size: 14px;
+  color: #e2e8f0;
+  margin-bottom: 8px;
+}
+
+.stat-card strong {
+  font-size: 1.9rem;
+}
+
+.score {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+.timer {
+  background: linear-gradient(135deg, #581c87, #7c3aed);
+}
+
+.lap {
+  background: linear-gradient(135deg, #166534, #16a34a);
+}
+
+.distraction {
+  background: linear-gradient(135deg, #991b1b, #dc2626);
+}
+
+.mode-box {
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.mode-label {
+  display: block;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 8px;
+}
+
+#mode {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.summary-box {
+  flex: 1;
+  min-height: 0;
+  background: #111827;
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary-item,
+.summary-sites {
+  background: #334155;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #e2e8f0;
+  line-height: 1.5;
+}
+
+.summary-sites {
+  flex: 1;
+  min-height: 90px;
+  overflow: auto;
+}
+
+@media (max-width: 980px) {
+  body {
+    overflow: auto;
+  }
+
+  .app {
+    height: auto;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .status-pill {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .form-grid,
+  .button-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  textarea {
+    min-height: 110px;
+  }
+}
